@@ -1,0 +1,9 @@
+Bootstrap: docker
+From: ghcr.io/swot-confluence/setfinder:latest
+
+%files
+    run_setfinder.py /app/run_setfinder.py
+    sets/. /app/sets/
+
+%runscript
+    exec /app/env/bin/python3 /app/run_setfinder.py "$@"

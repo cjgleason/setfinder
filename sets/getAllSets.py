@@ -167,15 +167,7 @@ def SetParameters(algo, cont, expanded):
         params['MinimumReaches']=1
         params['AllowedReachOverlap']=.67
         params['RequireSetReachesInput']=RequireAllReachesInFile # typically set to true: requires all reaches in set to be in input reach list
-    elif algo == 'NeoBAM':
-        params['RequireIdenticalOrbits']=False
-        params['DrainageAreaPctCutoff']=10.
-        params['AllowRiverJunction']=False
-        params['Filename']=f'neosets_{cont.lower()}.json'
-        params['MaximumReachesEachDirection']=1000
-        params['MinimumReaches']=3
-        params['AllowedReachOverlap']=0 # specify -1 to just remove duplicates
-        params['RequireSetReachesInput']=RequireAllReachesInFile # typically set to true: requires all reaches in set to be in input reach list
+
         
  
     return params
